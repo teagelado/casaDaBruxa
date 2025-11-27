@@ -1,0 +1,74 @@
+[
+{
+    "nome":"Magia elemental",
+    "descricao":"magia que controla os elementos da natureza",
+    "categoria":"magia",
+    "link":"https://superpoderes.fandom.com/wiki/Magia_Elemental"
+},
+{
+    "nome":"Cartas de Tarot",
+    "descricao":"Ler o futuro nas Cartas",
+    "categoria":"Adivinhação",
+    "link":"https://superpoderes.fandom.com/wiki/Cartomancia"
+},
+{
+    "nome":"Ervas e Plantas",
+    "descricao":"Uso de ervas e plantas para fins medicinais e mágicos",
+    "categoria":"Herbologia",
+    "link":"https://www.alemdesalem.com.br/as-10-principais-ervas-que-as-bruxas-devem-ter/?srsltid=AfmBOoreXfw5aJ9u7pMa7qJX_Jrt-T2sAwxzC573kt_ri-HEza2C4vk"
+},
+{
+    "nome":"Astrologia",
+    "descricao":"Estudo da influência dos corpos celestes no destino e comportamento das pessoas.",
+    "categoria":"Adivinhação",
+    "link":"https://www.personare.com.br/astrologia"
+},
+{
+    "nome":"Cristais e Pedras",
+    "descricao":"Utilização de cristais e pedras para canalizar energias, cura, proteção e equilíbrio.",
+    "categoria":"Cristalomancia",
+    "link":"https://www.cristaisdecurvelo.com.br/blog/o-significado-das-pedras-e-cristais-guia-completo"
+},
+{
+    "nome":"Poções",
+    "descricao":"A arte de criar misturas mágicas com ingredientes específicos para obter resultados desejados.",
+    "categoria":"Alquimia",
+    "link":"https://aminoapps.com/c/wicca-bruxaria/page/blog/como-fazer-uma-pocao/moaY_m0hbuJ3kQkLg3G3G13kGgV1nQzE2"
+},
+{
+    "nome":"Runas",
+    "descricao":"Antigo alfabeto nórdico usado como oráculo para obter orientação e prever o futuro.",
+    "categoria":"Adivinhação",
+    "link":"https://www.astrocentro.com.br/blog/runas/runas-significados/"
+},
+{
+    "nome":"Quiromancia",
+    "descricao":"A arte de ler as linhas da mão para interpretar a personalidade e prever o futuro de uma pessoa.",
+    "categoria":"Adivinhação",
+    "link":"https://www.personare.com.br/conteudo/quiromancia-o-que-e-e-como-ler-as-maos-m6159"
+},
+{
+    "nome":"Numerologia",
+    "descricao":"Estudo do significado oculto dos números e sua influência na vida humana.",
+    "categoria":"Adivinhação",
+    "link":"https://www.personare.com.br/numerologia"
+},
+{
+    "nome":"Magia de Cura",
+    "descricao":"A arte de usar energia mágica para restaurar a saúde, curar ferimentos e remover doenças.",
+    "categoria":"Magia Branca",
+    "link":"https://superpoderes.fandom.com/wiki/Magia_de_Cura"
+},
+{
+    "nome":"Magia de Luz",
+    "descricao":"Canaliza energia positiva e luz para purificar, proteger e banir as trevas e a negatividade.",
+    "categoria":"Magia Branca",
+    "link":"https://superpoderes.fandom.com/wiki/Magia_de_Luz"
+},
+{
+    "nome":"Magia Negra",
+    "descricao":"Uso de poderes sobrenaturais para fins egoístas, maliciosos ou para prejudicar outros.",
+    "categoria":"Magia das Trevas",
+    "link":"https://superpoderes.fandom.com/wiki/Magia_Negra"
+}
+]
